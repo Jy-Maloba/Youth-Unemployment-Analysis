@@ -20,6 +20,8 @@ The work follows the **CRISP-DM** method and compares three families of models: 
 
 ## 2. Key findings
 
+<img width="1327" height="737" alt="overview" src="https://github.com/user-attachments/assets/a4b4d782-18fc-4dc1-b0bb-33b55425305e" />
+
 - **Kenya** had 15.5% youth unemployment in 2024, about double the regional median (8.3%). It ranks 15th of 44 countries. It stayed near 7% until 2016, then rose; the rise began in 2017.
 - **Between countries**, youth unemployment is higher where more jobs are in services and fewer in farming, and where internet use and electricity access are higher. **Within a country over time**, these links almost vanish (correlations between -0.06 and +0.08). Only 4% of all variation in youth unemployment is movement within countries; 96% is differences between countries.
 - **K-means** found three types of country: farm-based and offline (20 countries, 6.8% youth unemployment), in transition (12, 16.6%; Kenya is here), and services-led and connected (12, 25.8%). Youth unemployment was not given to the algorithm.
